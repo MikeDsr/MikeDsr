@@ -16,15 +16,20 @@ const MikeDsr = {
 
 <h3>🕹️ Project &nbsp;<code>$ ./run --project</code></h3>
 
-<h4>🪨 <a href="https://github.com/MikeDsr/PrimitiveEra">Primitive Era · 原始纪元</a></h4>
+<h4>⚔️ <a href="https://mikedsr.github.io/OOpre_Game/">誓约竞技场 · Oath Arena</a></h4>
 
-<blockquote>Top-down 2D survival + base defense game (PC/Web). HTML5 Canvas, pure JS.</blockquote>
+<blockquote>基于北航 2026 OOpre 作业引擎的 2.5D 回合制混战网页游戏。零依赖、零外部素材：画面由 Canvas 程序化绘制，音效与配乐由 Web Audio 实时合成。</blockquote>
 
 <div>
-  <a href="https://MikeDsr.github.io/PrimitiveEra/"><img src="https://img.shields.io/badge/🎮%20Play%20Online-00F5FF?style=for-the-badge&labelColor=0D1117" alt="Play Online" /></a>
-  <a href="https://github.com/MikeDsr/PrimitiveEra"><img src="https://img.shields.io/badge/📦%20Repo-0D1117?style=for-the-badge&logo=github&logoColor=00F5FF" alt="Repo" /></a>
+  <a href="https://mikedsr.github.io/OOpre_Game/"><img src="https://img.shields.io/badge/🎮%20Play%20Online-00F5FF?style=for-the-badge&labelColor=0D1117" alt="Play Online" /></a>
+  <a href="https://github.com/MikeDsr/OOpre_Game"><img src="https://img.shields.io/badge/📦%20Repo-0D1117?style=for-the-badge&logo=github&logoColor=00F5FF" alt="Repo" /></a>
+</div>
+
+<div>
   <img src="https://img.shields.io/badge/HTML5%20Canvas-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5 Canvas" />
   <img src="https://img.shields.io/badge/Pure%20JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="Pure JS" />
+  <img src="https://img.shields.io/badge/Web%20Audio%20API-FF6B6B?style=flat-square&logo=web-audio-api&logoColor=white" alt="Web Audio API" />
+  <img src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
 </div>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" alt="divider" />
